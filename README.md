@@ -1,213 +1,199 @@
-# NETWORKWALKSEMMANUEL-B084-WK2-PM4-THEHARVESTER
-TheHarvester Footprinting
-# FOOTPRINTING & RECONNAISSANCE REPORT
-## W2-PM4 — Information Gathering Using theHarvester
 
-**Networkwalks | Cybersecurity & Ethical Hacking**
+# FOOTPRINTING & RECONNAISSANCE REPORT
+## W2-PM4 – Information Gathering Using theHarvester
+
+---
+
+## 1. Project Overview
 
 | Field | Details |
 |---|---|
 | Project Module | W2-PM4 |
 | Project Title | Footprinting & Reconnaissance |
 | Student Name | Oshadhee Thalagoda |
-| Student ID / Batch | B084 |
+| Student ID | B084 |
 | Operating System | Kali Linux 2026.3 |
 | Tool | theHarvester 4.11.1 |
 | Target Domain | microsoft.com |
-| Project Type | Passive Reconnaissance |
+| Assessment Type | Passive Reconnaissance |
 
 ---
 
-## 1. Introduction
+## 2. Introduction
 
-Footprinting and reconnaissance are important stages of cybersecurity assessments. These activities involve collecting publicly available information about an organization to understand its digital presence and potential exposure.
+Footprinting and reconnaissance are important stages in cybersecurity assessments. They involve collecting publicly available information about a target organization to understand its digital presence and potential exposure.
 
-theHarvester is an open-source reconnaissance tool used to gather information from different public sources. It can identify email addresses, subdomains, hostnames, IP addresses, and other publicly available information associated with a target domain.
+theHarvester is an open-source reconnaissance tool used to gather information such as email addresses, hostnames, subdomains, IP addresses, and other publicly available information.
 
-This project focuses on using theHarvester in Kali Linux to perform information gathering against the target domain `microsoft.com`.
+In this project, theHarvester was used in Kali Linux to perform passive information gathering against the target domain **microsoft.com**.
 
-Two practical activities were performed using different data sources:
+Two practical activities were conducted:
 
 1. Information gathering using Baidu.
 2. Information gathering using all supported sources.
 
 ---
 
-## 2. Objectives
+## 3. Objectives
 
-- Understand the concepts of footprinting and reconnaissance.
-- Become familiar with the theHarvester tool.
-- Perform passive information gathering using Kali Linux.
-- Identify publicly available email addresses associated with a domain.
-- Identify publicly discoverable hosts and subdomains.
+- Understand the fundamentals of footprinting and reconnaissance.
+- Gain practical experience using theHarvester.
+- Perform passive information gathering against a target domain.
+- Identify publicly available email addresses, hosts, and IP addresses.
 - Explore different information-gathering sources.
-- Compare results obtained from different data sources.
-- Understand the security implications of publicly exposed information.
+- Analyze and interpret reconnaissance results.
+- Understand the limitations of external information sources.
 
 ---
 
-## 3. Tools and Technologies
+## 4. Tools and Technologies
 
-### 3.1 Kali Linux
+### 4.1 Kali Linux
 
-Kali Linux was used as the operating environment for conducting the reconnaissance activities.
+Kali Linux 2026.3 was used as the operating environment.
 
-### 3.2 theHarvester
+### 4.2 theHarvester
 
-theHarvester is an open-source information-gathering tool used during the reconnaissance phase of a security assessment.
+theHarvester version 4.11.1 was used to collect publicly available information associated with the target domain.
 
-It collects publicly available information from multiple sources, including search engines and other online services.
+<img width="1920" height="1080" alt="harvester" src="https://github.com/user-attachments/assets/823854a3-42e8-4eb8-b8be-c01bc4a89af7" />
 
-### 3.3 Project Environment
+### 4.3 Target Information
 
 | Component | Details |
 |---|---|
-| Operating System | Kali Linux 2026.3 |
-| Tool Version | theHarvester 4.11.1 |
 | Target Domain | microsoft.com |
+| Operating System | Kali Linux 2026.3 |
+| Tool Version | 4.11.1 |
 | Reconnaissance Method | Passive Information Gathering |
-| Task 1 Data Source | Baidu |
-| Task 2 Data Source | All Supported Sources |
 
 ---
 
-## 4. Practical Implementation
+## 5. Practical Implementation
 
-### 4.1 Task 1 — Information Gathering Using Baidu
+### 5.1 Task 1 – Information Gathering Using Baidu
 
 **Objective:**
 
-To identify email addresses, IP addresses, people, and hosts associated with the target domain `microsoft.com` using Baidu as the information source, with a maximum result limit of 1000.
+To perform information gathering against microsoft.com using Baidu as the selected information source.
 
 **Command Executed:**
 
-```bash
-theHarvester -d microsoft.com -l 1000 -b baidu
-```
+`theHarvester -d microsoft.com -l 1000 -b baidu`
 
-**Command Explanation:**
+**Command Parameters:**
 
 | Parameter | Description |
 |---|---|
-| `theHarvester` | Executes the reconnaissance tool |
 | `-d` | Specifies the target domain |
 | `microsoft.com` | Target domain |
-| `-l 1000` | Sets the maximum result limit to 1000 |
-| `-b baidu` | Selects Baidu as the data source |
+| `-l 1000` | Maximum result limit |
+| `-b baidu` | Selects Baidu as the information source |
 
 **Execution Process:**
 
-1. Opened Kali Linux.
-2. Launched the terminal.
-3. Executed the theHarvester command with the target domain.
+1. Opened the Kali Linux terminal.
+2. Executed the theHarvester command.
+3. Specified microsoft.com as the target domain.
 4. Selected Baidu as the information source.
 5. Reviewed the results displayed in the terminal.
 
 **Results Obtained:**
 
-| Finding | Result |
+| Information Category | Result |
 |---|---|
-| Target Domain | microsoft.com |
-| Data Source | Baidu |
-| Result Limit | 1000 |
-| IP Addresses Found | 0 |
-| Email Addresses Found | 0 |
-| People Found | 0 |
-| Hosts Found | 0 |
+| IP Addresses | 0 |
+| Email Addresses | 0 |
+| People | 0 |
+| Hosts | 0 |
 
 **Observations:**
 
-The theHarvester tool successfully initiated the search using Baidu. However, no IP addresses, email addresses, people, or hosts were returned in the displayed output.
-
-This indicates that the selected source did not provide any matching results during this particular execution.
+The tool successfully initiated the Baidu search. However, no matching IP addresses, email addresses, people, or hosts were returned during this execution.
 
 **Screenshot Evidence:**
 
-![Task 1 - Baidu Information Gathering](screenshots/task1-baidu.png)
+<img width="1920" height="1080" alt="baidu (2)" src="https://github.com/user-attachments/assets/b07ea338-6001-418b-921c-89cebe1bce97" />
 
-*Figure 1: Execution of theHarvester using Baidu as the data source.*
+*Figure 1: Execution of theHarvester using Baidu.*
 
 ---
 
-### 4.2 Task 2 — Information Gathering Using All Sources
+### 5.2 Task 2 – Information Gathering Using All Supported Sources
 
 **Objective:**
 
-To gather publicly available information associated with `microsoft.com` using all supported information sources, with a maximum result limit of 50.
+To perform a broader reconnaissance activity against microsoft.com using all supported information sources.
 
 **Command Executed:**
 
-```bash
-theHarvester -d microsoft.com -l 50 -b all
-```
+`theHarvester -d microsoft.com -l 50 -b all`
 
-**Command Explanation:**
+**Command Parameters:**
 
 | Parameter | Description |
 |---|---|
-| `theHarvester` | Executes the reconnaissance tool |
 | `-d` | Specifies the target domain |
 | `microsoft.com` | Target domain |
-| `-l 50` | Sets the maximum result limit to 50 |
+| `-l 50` | Maximum result limit |
 | `-b all` | Selects all supported information sources |
 
 **Execution Process:**
 
 1. Opened the Kali Linux terminal.
-2. Executed the theHarvester command with the target domain.
-3. Selected all supported information sources.
-4. Allowed the tool to process the available sources.
-5. Reviewed the information and error messages displayed in the terminal.
-6. Examined the final results summary.
+2. Executed the theHarvester command.
+3. Specified microsoft.com as the target domain.
+4. Selected all supported information sources.
+5. Allowed the tool to process the available sources.
+6. Reviewed the final results and errors reported during execution.
 
 **Results Obtained:**
 
-| Finding | Result |
+| Information Category | Result |
 |---|---|
-| Target Domain | microsoft.com |
-| Data Sources | All Supported Sources |
-| Result Limit | 50 |
-| IP Addresses Found | 0 |
-| Email Addresses Found | 0 |
-| People Found | 0 |
-| Hosts Found | 0 |
-| LinkedIn Users Found | 0 |
-| LinkedIn Links Found | 0 |
+| IP Addresses | 0 |
+| Email Addresses | 0 |
+| People | 0 |
+| Hosts | 0 |
+| LinkedIn Users | 0 |
+| LinkedIn Links | 0 |
 
-**Observations:**
+**Information Sources Attempted:**
 
-During execution, theHarvester attempted to gather information from multiple sources, including Baidu, Certspotter, DuckDuckGo, Common Crawl, GitLab, Hackertarget, Hudson Rock, Mojeek, OTX, RapidDNS, Subdomain Center, Yahoo, and Wayback Archive.
+- Baidu
+- Certspotter
+- DuckDuckGo
+- Common Crawl
+- GitLab
+- Hackertarget
+- Hudson Rock
+- Mojeek
+- OTX
+- RapidDNS
+- Subdomain Center
+- Yahoo
+- Wayback Archive
+- Shodan InternetDB
 
-However, several sources could not be accessed successfully.
+**Observations and Challenges:**
 
 **1. Missing API Keys**
 
-Several services required API keys that were not configured in the local theHarvester API configuration file.
+Multiple information sources required API keys that were not configured in the local API configuration file.
 
-Examples included:
-
-- Censys
-- Shodan
-- Hunter
-- VirusTotal
-- BuiltWith
-- SecurityScorecard
-- GitHub
-- DNSDumpster
+Examples included Censys, Shodan, Hunter, VirusTotal, BuiltWith, GitHub, DNSDumpster, and SecurityScorecard.
 
 **2. Network Connectivity Issues**
 
 Some services experienced connection timeouts while attempting to retrieve information.
 
-For example, the Leaklookup and THC services reported connection-related errors.
-
 **3. API Response Errors**
 
-Some sources returned unexpected responses or could not provide usable results during execution.
+Some sources returned unexpected or invalid responses, preventing successful information retrieval.
 
-**4. Final Search Summary**
+**4. Final Results**
 
-The tool displayed the following final results:
+The tool completed its execution and displayed:
 
 - No IPs found.
 - No emails found.
@@ -216,24 +202,20 @@ The tool displayed the following final results:
 - No LinkedIn users found.
 - LinkedIn links found: 0.
 
-The results represent the information retrieved during this particular execution. They do not establish that the target domain has no publicly available information.
+These results represent this particular execution and do not establish that the target domain has no publicly available information.
 
 **Screenshot Evidence:**
 
-![Task 2 - All Sources Information Gathering](screenshots/task2-all-sources.png)
+![Uploading all.png…]()
 
-*Figure 2: Execution of theHarvester using all supported information sources.*
+*Figure 2: Execution of theHarvester using all supported sources.*
 
 ---
 
-## 5. Comparison of Results
+## 6. Comparison of Results
 
-The following table summarizes the results obtained from both practical activities.
-
-| Finding | Task 1: Baidu | Task 2: All Sources |
+| Information Category | Baidu | All Sources |
 |---|---:|---:|
-| Target Domain | microsoft.com | microsoft.com |
-| Result Limit | 1000 | 50 |
 | IP Addresses | 0 | 0 |
 | Email Addresses | 0 | 0 |
 | People | 0 | 0 |
@@ -241,45 +223,37 @@ The following table summarizes the results obtained from both practical activiti
 | LinkedIn Users | Not reported | 0 |
 | LinkedIn Links | Not reported | 0 |
 
-### Analysis
+**Analysis:**
 
-Both activities returned zero findings for the main information categories.
+Both reconnaissance activities returned zero findings for the main information categories.
 
-The Baidu search completed without displaying any matching information.
-
-The all-sources search attempted to retrieve information from a wider range of sources. However, the results were affected by missing API keys, network connectivity problems, and unexpected API responses.
-
-Therefore, although the second task involved more information sources, it did not produce additional findings during this execution.
+The Baidu search did not return matching information. The all-sources search attempted to gather information from a wider range of sources, but several services could not be accessed successfully due to missing API keys, network connectivity issues, and API response errors.
 
 ---
 
-## 6. Security Implications
+## 7. Security Implications
 
-Footprinting and reconnaissance help security professionals understand the information that may be publicly accessible about an organization.
+Footprinting and reconnaissance help organizations understand the information they expose publicly.
 
-The information collected through these activities can have several security implications.
+### 7.1 Email Address Exposure
 
-### 6.1 Email Address Exposure
+Publicly available email addresses may be used in phishing campaigns and social engineering activities.
 
-Publicly available email addresses may be used in phishing campaigns and other social engineering activities.
+### 7.2 Subdomain Exposure
 
-### 6.2 Subdomain Exposure
+Publicly discoverable subdomains can reveal additional services and systems associated with an organization.
 
-Discovered subdomains can reveal additional services and systems associated with an organization.
+### 7.3 Organizational Information Exposure
 
-### 6.3 Organizational Information Exposure
+Public information may reveal details about an organization's digital presence and infrastructure.
 
-Information available through public sources may reveal details about an organization's digital presence and infrastructure.
+### 7.4 External Attack Surface Awareness
 
-### 6.4 External Attack Surface Awareness
-
-Passive reconnaissance helps organizations understand what information is visible to external parties and identify areas that may require further security assessment.
+Passive reconnaissance helps organizations understand what information is visible to external parties and identify areas requiring further security assessment.
 
 ---
 
-## 7. Recommendations
-
-Based on the concepts explored in this project, the following recommendations are relevant:
+## 8. Recommendations
 
 1. Regularly monitor publicly available organizational information.
 2. Maintain an updated inventory of organizational domains and subdomains.
@@ -291,66 +265,41 @@ Based on the concepts explored in this project, the following recommendations ar
 
 ---
 
-## 8. Challenges Encountered
+## 9. Challenges Encountered
 
-Several limitations were encountered while performing the practical activities.
+The following challenges were encountered:
 
 - Some information sources required API keys that were not configured.
 - Certain services experienced network connection timeouts.
 - Some APIs returned unexpected or invalid responses.
-- The searches did not return email addresses, IP addresses, people, or hosts.
+- Neither activity returned matching email addresses, IP addresses, people, or hosts.
 
-These challenges demonstrated that reconnaissance results can depend on the availability, accessibility, and configuration of external information sources.
+These challenges demonstrated that reconnaissance results depend on the availability, accessibility, and configuration of external information sources.
 
 ---
 
-## 9. Conclusion
+## 10. Conclusion
 
 This project provided practical experience in performing footprinting and passive reconnaissance using theHarvester in Kali Linux.
 
-Two activities were completed using Baidu and all supported information sources to gather publicly available information associated with the target domain `microsoft.com`.
+Two reconnaissance activities were conducted against microsoft.com using Baidu and all supported information sources.
 
-Both executions returned zero findings for the main information categories. During the all-sources execution, several external services could not be accessed because of missing API keys, network connectivity problems, and API response errors.
+Both activities returned zero findings for the main information categories. During the all-sources activity, several external services could not be accessed successfully due to missing API keys, connectivity issues, and unexpected API responses.
 
-Although no matching information was retrieved, the activities helped demonstrate how to execute theHarvester, select different information sources, interpret terminal output, and identify limitations encountered during information gathering.
+Although no matching information was retrieved, the practical activities improved my understanding of how to use theHarvester, select different information sources, interpret reconnaissance results, and identify limitations during information gathering.
 
-Overall, this project improved practical understanding of passive reconnaissance and its importance in cybersecurity assessments.
-
----
-
-## 10. Evidence and Repository Structure
-
-The following screenshots were captured during the practical activities:
-
-| Evidence | Description |
-|---|---|
-| Task 1 Screenshot | Baidu search execution and final results |
-| Task 2 Screenshot | All-sources search execution and final results |
-
-### Repository Structure
-
-```text
-NETWORKWALKSOSHADHEE-B084-WK2-PM4-THEHARVESTER/
-│
-├── README.md
-│
-└── screenshots/
-    ├── task1-baidu.png
-    └── task2-all-sources.png
-```
+Overall, this project strengthened my practical knowledge of passive reconnaissance and its importance in cybersecurity assessments.
 
 ---
 
 ## 11. References
 
-1. Networkwalks — Week 2, Project Module 4: Footprinting & Reconnaissance.
-2. theHarvester — [Official GitHub Repository](https://github.com/laramies/theHarvester).
-3. Kali Linux — [Official Website](https://www.kali.org/).
-4. theHarvester Documentation — [Read the Docs](https://theHarvester.readthedocs.io/).
-5. Networkwalks — [Official Website](https://networkwalks.com/).
+1. [theHarvester – Official GitHub Repository](https://github.com/laramies/theHarvester)
+2. [Kali Linux – Official Website](https://www.kali.org/)
+3. [theHarvester Documentation](https://theHarvester.readthedocs.io/)
 
 ---
 
 **End of Report**
 
-*Prepared as part of the Networkwalks Cybersecurity & Ethical Hacking practical project.*
+*Networkwalks | Cybersecurity & Ethical Hacking*

@@ -206,7 +206,6 @@ These results represent this particular execution and do not establish that the 
 
 **Screenshot Evidence:**
 
-![Uploading all.png…]()
 
 *Figure 2: Execution of theHarvester using all supported sources.*
 
